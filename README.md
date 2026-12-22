@@ -1,5 +1,5 @@
 # 🎬 Akıllı Film Öneri Sistemi
-
+![Uygulama ekran görüntüsü](Resim.png)
 Bu proje, Streamlit arayüzüne sahip bir film öneri sistemidir. Bir film seçtiğinizde, kosinüs benzerliği kullanarak en benzer 5 filmi bulur ve TMDB API aracılığıyla afişlerini gösterir.
 
 ## 📌 Proje Özeti
